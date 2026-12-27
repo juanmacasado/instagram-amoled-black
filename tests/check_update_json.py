@@ -13,7 +13,7 @@ import json
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-REPO = "juanmacasado/Instagram-AMOLED-Black"
+REPO = "juanmacasado/instagram-amoled-black"
 prop = dict(l.split("=", 1) for l in (ROOT / "module" / "module.prop").read_text().splitlines() if "=" in l)
 upd = json.loads((ROOT / "update.json").read_text())
 ver = upd["version"]
