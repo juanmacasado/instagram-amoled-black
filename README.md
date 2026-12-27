@@ -1,10 +1,15 @@
 # Instagram AMOLED Black
 
+[![CI](https://github.com/juanmacasado/Instagram-AMOLED-Black/actions/workflows/ci.yml/badge.svg)](https://github.com/juanmacasado/Instagram-AMOLED-Black/actions/workflows/ci.yml)
+[![Latest release](https://img.shields.io/github/v/release/juanmacasado/Instagram-AMOLED-Black)](https://github.com/juanmacasado/Instagram-AMOLED-Black/releases/latest)
+[![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](LICENSE)
+
 KernelSU / Magisk module that makes Instagram's dark mode pure black
 (`#000000`) with a **fabricated resource overlay**, the mechanism behind
 Android's own dynamic colors. Nothing is mounted and no APK is installed.
-Tested with Instagram 460.0.0.45.74 and KernelSU Next on a OnePlus 7 and a
-OnePlus 12, both with Android 17.
+Tested with Instagram 460.0.0.45.74 and KernelSU Next on the OnePlus 7
+(`guacamoleb`) and the OnePlus 12 (`waffle`), both with Android 17. It does not
+depend on the phone.
 
 ## Why an overlay
 
